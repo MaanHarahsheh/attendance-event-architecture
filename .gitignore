@@ -1,0 +1,6 @@
+*.class
+/build/
+
+# Academic submissions held for separate review
+/Project Phase 2.pdf
+/Untitled document.pdf
