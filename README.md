@@ -60,6 +60,11 @@ These figures document the original system design.
 
 ![Attendance report Builder class design](diagrams/attendance-report-builder-class-diagram.png)
 
+### Alternate design exports
+
+- [Alternate attendance use cases](diagrams/attendance-use-cases-alternate.png)
+- [Alternate interface context](diagrams/interface-context-alternate.png)
+
 ## Run the example
 
 Install a JDK and check `javac -version` and `java -version`. JDK 25 was tested. The demo uses the Java standard library. From the repository root in PowerShell, compile the source files and run its main class:
